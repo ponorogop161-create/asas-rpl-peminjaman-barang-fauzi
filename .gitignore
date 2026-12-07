@@ -1,0 +1,16 @@
+# File sistem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File sementara
+*.log
+*.tmp
+
+# Konfigurasi lokal berisi password database
+config/koneksi.php
+config/database.php
+
+# Folder upload
+uploads/*
+!uploads/.gitkeep
